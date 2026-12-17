@@ -38,6 +38,7 @@
     <div class="dtags"><span class="dtag">AI / ML</span><span class="dtag">PINN</span><span class="dtag">LSTM</span><span class="dtag">Li-ion Battery</span></div>
     <div class="rule"></div>
     <div class="dbody"><p>NeuroECM is an equivalent circuit model (ECM) for Li-ion batteries that integrates a Long Short-Term Memory (LSTM) network with Multi-Layer Perceptron (MLP) networks to improve battery state estimation. The LSTM processes historical current sequences to estimate State-of-Charge (SOC), while the MLP networks use automatic differentiation to learn the battery model parameters.</p><p>Instead of plain mean squared error, the model is trained with a weighted smooth Mean Absolute Error (wMAE) loss that prioritizes early-stage accuracy to limit long-term error accumulation. A boundary loss enforces physical constraints so that predictions stay realistic, which keeps the model interpretable.</p><p>Validated on 18650 Li-ion battery experimental data, NeuroECM reached an MAE of 0.03963 for SOC estimation and 0.04592 for terminal voltage prediction, making it a promising approach for real-time battery management. The work was presented at the 2025 IEEE NEWCAS conference.</p></div>
+    <a class="repo-btn" href="https://github.com/sourissahu/neuroecm-pinn-li-ion-battery" target="_blank" rel="noopener"><i class="fab fa-github"></i> View on GitHub</a>
   </div>
   <script>
     // When going back, auto-switch to portfolio tab
