@@ -24,6 +24,8 @@
     .rule { height:1px; background:var(--parch); margin-bottom:32px; }
     .dbody p { color:var(--text2); font-size:0.97rem; line-height:1.9; margin-bottom:20px; }
     .dbody p::first-letter { font-family:var(--serif); font-size:1.4em; font-weight:700; color:var(--amber); float:left; line-height:1; margin-right:4px; }
+    .repo-btn { display:inline-flex; align-items:center; gap:10px; margin-top:12px; padding:12px 22px; background:var(--forest); color:var(--amber2); font-family:var(--mono); font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none; border-radius:3px; transition:background 0.25s; }
+    .repo-btn:hover { background:var(--forest2); color:#fff; }
   </style>
 </head>
 <body>
@@ -36,6 +38,7 @@
     <div class="dtags"><span class="dtag">VLSI</span><span class="dtag">Power Electronics</span><span class="dtag">MATLAB/Simulink</span><span class="dtag">Energy Storage</span></div>
     <div class="rule"></div>
     <div class="dbody"><p>Developed a comprehensive simulation model for a Battery-Supercapacitor Hybrid Energy Storage System (HESS) for electric vehicle applications using MATLAB/Simulink, focusing on energy management and power distribution strategies.</p><p>Implemented rule-based and fuzzy-logic energy management algorithms to optimally split power demand between the battery and supercapacitor, reducing battery stress, extending cycle life, and improving overall system efficiency during peak power events such as acceleration and regenerative braking.</p><p>Validated the model under standard drive cycles (UDDS, HWFET), demonstrating measurable improvements in energy efficiency and battery degradation rate compared to battery-only configurations.</p></div>
+    <a class="repo-btn" href="https://github.com/sourissahu/battery-supercapacitor-hybrid-vehicle-modelling" target="_blank" rel="noopener"><i class="fab fa-github"></i> View on GitHub</a>
   </div>
   <script>
     // When going back, auto-switch to portfolio tab
