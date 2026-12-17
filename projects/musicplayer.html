@@ -24,6 +24,8 @@
     .rule { height:1px; background:var(--parch); margin-bottom:32px; }
     .dbody p { color:var(--text2); font-size:0.97rem; line-height:1.9; margin-bottom:20px; }
     .dbody p::first-letter { font-family:var(--serif); font-size:1.4em; font-weight:700; color:var(--amber); float:left; line-height:1; margin-right:4px; }
+    .repo-btn { display:inline-flex; align-items:center; gap:10px; margin-top:12px; padding:12px 22px; background:var(--forest); color:var(--amber2); font-family:var(--mono); font-size:0.75rem; letter-spacing:0.08em; text-transform:uppercase; text-decoration:none; border-radius:3px; transition:background 0.25s; }
+    .repo-btn:hover { background:var(--forest2); color:#fff; }
   </style>
 </head>
 <body>
@@ -36,6 +38,7 @@
     <div class="dtags"><span class="dtag">VLSI</span><span class="dtag">Sensor Design</span><span class="dtag">Analog Electronics</span></div>
     <div class="rule"></div>
     <div class="dbody"><p>Designed and characterized a Dissolved Oxygen (DO) sensor circuit for environmental monitoring applications, focusing on precision analog front-end design and signal conditioning.</p><p>Developed readout circuitry capable of measuring dissolved oxygen levels in aqueous solutions with high accuracy and low power consumption, suitable for portable and embedded sensor platforms.</p><p>Performed SPICE simulations to validate the sensor&apos;s linearity, sensitivity, and noise performance across a wide range of operating conditions.</p></div>
+    <a class="repo-btn" href="https://github.com/sourissahu/dissolved-oxygen-sensor" target="_blank" rel="noopener"><i class="fab fa-github"></i> View on GitHub</a>
   </div>
   <script>
     // When going back, auto-switch to portfolio tab
