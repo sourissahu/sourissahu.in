@@ -1,0 +1,17 @@
+/* Publications section (data from publications.json, synced from Google Scholar) */
+#publications { background: var(--cream2); }
+.pub-stats { display: flex; gap: 40px; flex-wrap: wrap; margin-bottom: 40px; }
+.pub-stat-num { font-family: var(--serif); font-size: 2rem; font-weight: 700; color: var(--amber); line-height: 1; }
+.pub-stat-label { font-family: var(--mono); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text3); margin-top: 4px; }
+.pub-list { display: flex; flex-direction: column; gap: 16px; }
+.pub-card { background: var(--card); border: 1px solid var(--parch); border-radius: var(--r); padding: 24px 28px; display: grid; grid-template-columns: 1fr auto; gap: 24px; transition: all var(--tr); }
+.pub-card:hover { border-color: var(--rule); box-shadow: 0 8px 40px rgba(21,43,30,0.12); transform: translateY(-3px); }
+.pub-title { font-family: var(--serif); font-size: 1.05rem; font-weight: 600; line-height: 1.35; margin-bottom: 6px; }
+.pub-authors { font-size: 0.88rem; color: var(--text2); }
+.pub-venue { font-size: 0.85rem; font-style: italic; color: var(--text3); margin-top: 2px; }
+.pub-side { text-align: right; font-family: var(--mono); font-size: 0.72rem; color: var(--text3); white-space: nowrap; }
+.pub-year { color: var(--amber); font-size: 0.9rem; font-weight: 500; }
+.pub-cites { margin-top: 6px; }
+.pub-foot { margin-top: 32px; }
+.pub-note { font-family: var(--mono); font-size: 0.68rem; color: var(--text3); margin-top: 14px; }
+@media (max-width: 600px) { .pub-card { grid-template-columns: 1fr; } .pub-side { text-align: left; } }
