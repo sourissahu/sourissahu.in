@@ -813,7 +813,7 @@
     <div class="hero-photo-overlay">
       <div class="hero-stat-row">
         <div class="hero-stat">
-          <div class="hero-stat-num">4+</div>
+          <div class="hero-stat-num" id="research-years">5+</div>
           <div class="hero-stat-label">Years Research</div>
         </div>
         <div class="hero-stat">
@@ -1161,6 +1161,8 @@
 </footer>
 
 <script>
+// Research years: auto-updates (research started January 2021)
+(function(){var el=document.getElementById('research-years');if(el){var y=new Date().getFullYear()-2021;el.textContent=(y>0?y:1)+'+';}})();
 // Typing
 const roles = ['VLSI Engineer & Researcher','Embedded Systems Developer','AI Enthusiast'];
 let ri = 0, ci = 0, del = false;
